@@ -1,0 +1,28 @@
+[project]
+name = "federated-inspection"
+version = "0"
+description = "幾家公司不交出照片，也能一起訓練裂縫檢查模型嗎？用公開資料模擬的實驗"
+requires-python = ">=3.12,<3.13"
+dependencies = [
+    "matplotlib",
+    "nvflare==2.9.2",
+    "pillow",
+    "scikit-learn",
+    "torch",
+    "torchvision",
+]
+
+[dependency-groups]
+dev = ["pyright==1.1.414", "ruff==0.17.8"]
+
+[tool.uv]
+package = false
+
+[[tool.uv.index]]
+name = "pytorch-cpu"
+url = "https://download.pytorch.org/whl/cpu"
+explicit = true
+
+[tool.uv.sources]
+torch = { index = "pytorch-cpu" }
+torchvision = { index = "pytorch-cpu" }
