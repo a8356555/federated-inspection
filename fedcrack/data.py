@@ -38,9 +38,9 @@ class Tile:
 def source_photo(filename: str) -> str:
     """Return the id of the large photo a tile was cut from.
 
-    ASSUMPTION, not yet checked against the real files: "<photo>-<tile>.jpg".
+    "<photo>-<tile>.jpg", or "<photo>-<tile>_2.jpg" for 50 tiles; checked against the real zip.
     """
-    match = re.fullmatch(r"([0-9]+)-([0-9]+)\.jpg", filename)
+    match = re.fullmatch(r"([0-9]+)-([0-9]+)(?:_2)?\.jpg", filename)
     if match is None:
         raise DataError(f"不認得的檔名：{filename!r}。請確認格式後再改 source_photo()，不要猜。")
     return match[1]

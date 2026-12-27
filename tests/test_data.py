@@ -65,7 +65,16 @@ class ZipTest(unittest.TestCase):
 class SplitTest(unittest.TestCase):
     def test_unknown_filename_is_not_guessed(self) -> None:
         self.assertEqual(source_photo("7001-115.jpg"), "7001")
-        for name in ("7001.jpg", "7001_115.jpg", "a7001-115.jpg", "7001-115.png", "7001-115 (1).jpg", "7001-1-5.jpg"):
+        self.assertEqual(source_photo("7039-110_2.jpg"), "7039")
+        for name in (
+            "7001.jpg",
+            "7001_115.jpg",
+            "a7001-115.jpg",
+            "7001-115.png",
+            "7001-115 (1).jpg",
+            "7001-1-5.jpg",
+            "7001-1_3.jpg",
+        ):
             with self.subTest(name=name), self.assertRaises(DataError):
                 source_photo(name)
 
