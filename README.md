@@ -51,7 +51,7 @@
 
 只在 Linux 上跑過。
 
-1. 用瀏覽器從 SDNET2018 官方網站下載資料，把 `SDNET2018.zip` 放到 `data/sdnet2018/SDNET2018.zip`。這個檔不用解壓縮。如果下載到的是外層壓縮檔（裡面有 `SDNET2018.zip` 和一份 ReadMe），先解開外層。
+1. 用瀏覽器從 [SDNET2018 官方網站](https://digitalcommons.usu.edu/all_datasets/48/)下載資料，把 `SDNET2018.zip` 放到 `data/sdnet2018/SDNET2018.zip`。這個檔不用解壓縮。如果下載到的是外層壓縮檔（裡面有 `SDNET2018.zip` 和一份 ReadMe），先解開外層。
 2. 先裝好 [uv](https://docs.astral.sh/uv/)（Python 套件管理工具），再安裝環境：`uv sync`
 3. 執行：
 
@@ -85,6 +85,6 @@ scripts/check.sh
 
 ## 資料來源
 
-SDNET2018: A concrete crack image dataset for machine learning applications。作者 Marc Maguire、Sattar Dorafshan、Robert J. Thomas，Utah State University，2018。
+Maguire, M., Dorafshan, S., & Thomas, R. J. (2018). SDNET2018: A concrete crack image dataset for machine learning applications. Utah State University. https://doi.org/10.15142/T3TD19
 
-這個 repo 不含任何照片。資料附的 ReadMe 沒有寫授權條款，使用前請看官方網站上的說明。
+[官方下載頁](https://digitalcommons.usu.edu/all_datasets/48/)標示的授權是 CC BY 4.0（註明出處就可以使用）。作者的論文寫的是「供學術用途自由取用」，範圍比較窄，要用在商業產品前請先問作者。這個 repo 不含任何照片。這裡把照片轉成灰階、縮小後才訓練。
